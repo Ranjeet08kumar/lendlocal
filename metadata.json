@@ -1,0 +1,5 @@
+{
+  "name": "LendLocal",
+  "description": "A peer-to-peer lending platform connecting local lenders and borrowers based on location and interest rates.",
+  "requestFramePermissions": ["geolocation"]
+}
